@@ -1,0 +1,15 @@
+{
+  "title": "AI Cost & Observability",
+  "panels": [
+    {
+      "title": "Token Usage",
+      "type": "timeseries",
+      "targets": [{"expr": "rate(ai_tokens_total[5m])"}]
+    },
+    {
+      "title": "Estimated Cost",
+      "type": "timeseries",
+      "targets": [{"expr": "rate(ai_cost_usd[5m])"}]
+    }
+  ]
+}
